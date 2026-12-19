@@ -1,0 +1,8 @@
+backend/server
+backend/test_router
+backend/build/
+*.db
+!backend/demo.db
+node_modules/
+dist/
+.DS_Store
